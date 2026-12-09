@@ -44,7 +44,7 @@
 
 ### ◆ Operating Systems ◆
 
-<img src="https://skillicons.dev/icons?i=windows,linux,debian,kali&theme=dark" />
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali&theme=dark" />
 
 ### ◆ Tools ◆
 
