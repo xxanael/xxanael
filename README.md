@@ -27,7 +27,7 @@
 
 ## 👾 `[ ABOUT ]`
 
-- 🎓 Étudiant en **1ère année SSI** @ HECM
+- 🎓 Étudiant en **2eme année SSI** @ HECM
 - 🛡️ Compétiteur CTF — **Forensics · Web · OSINT · PWN**
 - 🤖 Auteur de l'ebook : *Guide pratique du débutant en cybersécurité*
 - 🏆 Actif sur **Root-Me · TryHackMe · Cylab Academy · HackTheBox**
